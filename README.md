@@ -15,6 +15,6 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/in/hilal-memisoglu-72142b305"><img src="https://img.shields.io/badge/linkedin-050607?style=for-the-badge&logo=linkedin&logoColor=1FC8FF" alt="LinkedIn"></a>
-  <a href="mailto:mmsglhilal@gmail.com"><img src="https://img.shields.io/badge/mail-050607?style=for-the-badge&logo=gmail&logoColor=B65CFF" alt="Mail"></a>
+    <a href="mailto:mmsglhilal@gmail.com"><img src="https://img.shields.io/badge/mmsglhilal@gmail.com-050607?style=for-the-badge&logo=gmail&logoColor=B65CFF" alt="mmsglhilal@gmail.com"></a>
   <img src="https://komarev.com/ghpvc/?username=HilalMemisoglu&style=for-the-badge&color=050607&label=views" alt="views">
 </p>
